@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Naz Public Model School emblem">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2D675"/><stop offset="1" stop-color="#B8860B"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 4 108 20v36c0 30-20 52-48 62C32 108 12 86 12 56V20z" fill="#0B1F3A" stroke="url(#g)" stroke-width="4"/>
+  <path d="M60 38c-10-7-22-8-32-5v40c10-3 22-2 32 5 10-7 22-8 32-5V33c-10-3-22-2-32 5z" fill="none" stroke="url(#g)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60 38v40" stroke="url(#g)" stroke-width="4"/>
+  <path d="M60 14l3.2 6.5 7.2 1-5.2 5 1.2 7.1L60 30.2l-6.4 3.4 1.2-7.1-5.2-5 7.2-1z" fill="url(#g)"/>
+  <text x="60" y="97" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="#F2D675" letter-spacing="2">NAZ</text>
+</svg>

@@ -1,0 +1,23 @@
+# Uploaded files are NEVER executed and PDFs are never served directly:
+# students reach them through /download.php (which can log + check login).
+Options -Indexes -ExecCGI
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+  php_flag engine off
+</IfModule>
+<IfModule mod_authz_core.c>
+  Require all denied
+  # Only public images (gallery / teacher photos) may be fetched directly
+  <FilesMatch "\.(jpe?g|png|webp)$">
+    Require all granted
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order deny,allow
+  Deny from all
+  <FilesMatch "\.(jpe?g|png|webp)$">
+    Allow from all
+  </FilesMatch>
+</IfModule>
